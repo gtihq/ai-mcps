@@ -8,7 +8,7 @@ import { join } from "node:path";
 
 const token = process.env.GH_TOKEN;
 const repo = process.env.REPO || "gtihq/ai-mcps";
-const tag = process.env.RELEASE_TAG || "master";
+const tag = process.env.RELEASE_TAG || "latest-build";
 const dir = process.env.RELEASE_DIR || "release";
 const dryRun = process.env.DRY_RUN === "1";
 const targetCommitish = process.env.TARGET_COMMITISH || null;

@@ -1,6 +1,6 @@
 name: Build and Release
 
-# Forgejo Actions builds every push. The rolling GitHub release "master" is
+# Forgejo Actions builds every push. The rolling GitHub release "latest-build" is
 # refreshed on every push to master (assets are replaced with --clobber).
 # GH_TOKEN is short lived: it is minted inline from the gti-ci GitHub App whose
 # credentials live in Vault and are injected as the Forgejo secrets GTI_CI_APP_ID
@@ -16,7 +16,7 @@ concurrency:
 
 env:
   REPO: gtihq/ai-mcps
-  RELEASE_TAG: master
+  RELEASE_TAG: latest-build
   GO_VERSION: "1.25.5"
   SERVERS: kabum mercadolivre shopee twitter zoom netdev
 
